@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<!-- saved from url=(0032)https://wguexams.github.io/cloud-security/ -->
+<!-- saved from url=(0042)https://wguexams.github.io/cloud-security/ -->
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q98PCV1Q15"></script>
+<script async="" src="./WGUEXAMS — Cloud Security Practice Exam_files/js"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -10,13 +10,13 @@
   gtag('config', 'G-Q98PCV1Q15');
 </script>
 <!-- Google AdSense -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8607281786536421" crossorigin="anonymous"></script>
+<script async="" src="./WGUEXAMS — Cloud Security Practice Exam_files/adsbygoogle.js.download" crossorigin="anonymous"></script>
 
 <title>WGUEXAMS — Cloud Security Practice Exam</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="./WGUEXAMS — Cloud Security Practice Exam_files/css2" rel="stylesheet">
 <meta name="theme-color" content="#001731">
 <meta property="og:title" content="WGU Exams — Cloud Security Practice Exam"><meta property="og:description" content="Free interactive WGU Cloud Security (D320) practice. No sign-up."><meta property="og:type" content="website">
 <style>
@@ -83,26 +83,33 @@ body.has-exam-chrome #examScroll{position:fixed;top:100px;bottom:76px;left:0;rig
 #examScroll{scrollbar-gutter:stable;display:none;}
 
 .wrap{max-width:980px;margin:0 auto;padding:26px 24px 60px;}
-.qnav{position:relative;}
-.qnav-toggle{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.25);color:#eaf1ff;padding:9px 16px;border-radius:7px;font:600 13.5px 'Inter',sans-serif;cursor:pointer;}
-.qnav-toggle:hover{background:rgba(255,255,255,0.18);}
-.qnav-toggle svg{width:14px;height:14px;transition:transform .15s;}
-.qnav.open .qnav-toggle svg{transform:rotate(180deg);}
-.qnav-panel{display:none;position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);width:min(348px,86vw);background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;max-height:300px;overflow:auto;box-shadow:0 14px 36px rgba(0,0,0,.34);}
-.qnav.open .qnav-panel{display:block;}
-.qnav-legend{display:flex;flex-wrap:wrap;gap:8px 13px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #e2e8f0;font:600 11px 'Inter',sans-serif;color:#334155;}
-.qnav-legend span{display:inline-flex;align-items:center;gap:5px;}
-.qnav-legend i{width:12px;height:12px;border-radius:3px;border:1px solid;display:inline-block;}
-.lg-ans{background:#dcfce7;border-color:#16a34a;}
-.lg-flag{background:#fef9c3;border-color:#eab308;}
-.lg-skip{background:#fee2e2;border-color:#ef4444;}
-.qnav-grid{display:flex;flex-wrap:wrap;gap:5px;}
-.qnav-btn{width:34px;height:31px;border-radius:6px;border:1px solid #e2e8f0;background:#f1f5f9;color:#475569;font:600 11.5px 'IBM Plex Mono',monospace;cursor:pointer;position:relative;}
-.qnav-btn:hover{filter:brightness(.95);}
-.qnav-btn.ans{background:#dcfce7;border-color:#16a34a;color:#14532d;}
-.qnav-btn.flag{background:#fef9c3;border-color:#eab308;color:#713f12;}
-.qnav-btn.skip{background:#fee2e2;border-color:#ef4444;color:#7f1d1d;}
-.qnav-btn.cur{outline:2px solid var(--cyan,#0070F0);outline-offset:1px;font-weight:700;}
+/* jump-to-question menu */
+.jump-btn{border:1px solid rgba(255,255,255,.45);border-radius:99px;background:rgba(255,255,255,.1);padding:5px 11px;margin:-1px -2px -3px 0;cursor:pointer;font-family:'Inter',sans-serif;font-size:12.5px;color:#fff;}
+.jump-btn:hover{background:rgba(255,255,255,.22);border-color:#fff;}
+.jump-overlay{position:fixed;inset:0;background:rgba(0,10,30,.6);display:none;align-items:center;justify-content:center;z-index:400;padding:16px;}
+.jump-overlay.show{display:flex;}
+.jump-modal{width:min(640px,100%);max-height:86vh;display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.35);font-family:'Inter',sans-serif;}
+.jump-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:linear-gradient(180deg,#0070F0,#005fd0);color:#fff;font:700 16px 'Space Grotesk',sans-serif;}
+.jump-close{background:none;border:none;color:#fff;font-size:16px;cursor:pointer;padding:4px 8px;}
+.jump-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 18px 4px;font-size:13.5px;color:#002855;font-weight:600;}
+.jump-tools input{width:88px;padding:8px 10px;font:16px 'Inter',sans-serif;border:1px solid #9fcdf2;border-radius:8px;color:#002855;background:#fff;}
+.jump-tools button{padding:9px 18px;border:none;border-radius:8px;background:#0070F0;color:#fff;font:600 13.5px 'Inter',sans-serif;cursor:pointer;}
+.jump-error{color:#b42318;font-size:12.5px;font-weight:500;}
+.jump-legend{display:flex;flex-wrap:wrap;gap:16px;padding:10px 18px 12px;font-size:12px;color:#48505c;border-bottom:1px solid #e3e9f2;}
+.jump-legend span{display:flex;align-items:center;gap:6px;}
+.jump-legend i{width:14px;height:14px;border-radius:4px;border:1px solid #c5d3e6;box-sizing:border-box;}
+.jump-legend .k-answered{background:#b9dcff;border-color:#6fb2f5;}
+.jump-legend .k-skipped{background:#fff;}
+.jump-legend .k-flagged{background:#ffdd00;border-color:#d9b800;}
+.jump-legend .k-current{background:#fff;border:3px solid #002855;}
+.jump-body{overflow:auto;padding:4px 18px 18px;}
+.jump-body h4{margin:14px 0 8px;font:700 13px 'Space Grotesk',sans-serif;color:#002855;}
+.jump-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px;}
+.jump-num{position:relative;height:42px;border:1px solid #c5d3e6;border-radius:8px;background:#fff;color:#002855;font:600 14px 'Inter',sans-serif;cursor:pointer;padding:0;}
+@media(hover:hover){.jump-num:hover{border-color:#0070F0;box-shadow:0 3px 8px rgba(0,40,85,.18);}}
+.jump-num.answered{background:#b9dcff;border-color:#6fb2f5;}
+.jump-num.flagged{background:#ffdd00;border-color:#d9b800;}
+.jump-num.current{border:3px solid #002855;font-weight:800;}
 
 /* ---------- Brief / incident-style header ---------- */
 .brief{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin-bottom:22px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;}
@@ -450,7 +457,7 @@ body.practice-mode #examTimerText{font-weight:600;}
 <div id="landingScreen">
   <div class="ls-hero">
     <a class="ls-brand" href="https://wguexams.github.io/">
-      <span class="ls-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <span class="ls-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"></path><path d="M9 12l2 2 4-4"></path></svg></span>
       WGU Exams
     </a>
     <div><span class="ls-pill"><span class="ls-dot"></span>D320 · CLOUD SECURITY</span></div>
@@ -465,18 +472,18 @@ body.practice-mode #examTimerText{font-weight:600;}
 
     <div class="ls-modes">
       <button class="ls-mode" id="practiceBtn" type="button">
-        <span class="ls-mode-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></span>
+        <span class="ls-mode-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"></path><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"></path></svg></span>
         <span class="ls-mode-txt"><b>Practice mode</b><span>Check each answer and read the explanation as you go. No timer.</span></span>
       </button>
       <button class="ls-mode ls-mode-exam" id="beginBtn" type="button">
-        <span class="ls-mode-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>
+        <span class="ls-mode-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2.5M9 2h6"></path></svg></span>
         <span class="ls-mode-txt"><b>Exam mode</b><span>90-minute timer, shuffled questions, no answers shown. Score at the end.</span></span>
       </button>
     </div>
 
     <div class="ls-cta">
       <a class="ls-ghost" href="https://wguexams.github.io/">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"></path></svg>
         All courses
       </a>
     </div>
@@ -484,27 +491,27 @@ body.practice-mode #examTimerText{font-weight:600;}
 
   <div class="ls-cards">
     <div class="ls-card ls-card-gold">
-      <div class="ls-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></div>
+      <div class="ls-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"></path></svg></div>
       <span class="ls-kicker">★ PREMIUM SUPPORT</span>
       <h3>Need more help passing?</h3>
       <p>I can help you pass your exam in one day.</p>
-      <div class="ls-qr"><svg viewBox="0 0 27 27" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="WhatsApp QR code"><rect width="27" height="27" fill="#fff"/><path fill="#000" d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM10,1H11V2H10zM11,1H12V2H11zM12,1H13V2H12zM13,1H14V2H13zM14,1H15V2H14zM17,1H18V2H17zM19,1H20V2H19zM20,1H21V2H20zM21,1H22V2H21zM22,1H23V2H22zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM1,2H2V3H1zM7,2H8V3H7zM9,2H10V3H9zM13,2H14V3H13zM15,2H16V3H15zM19,2H20V3H19zM25,2H26V3H25zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM10,3H11V4H10zM11,3H12V4H11zM12,3H13V4H12zM15,3H16V4H15zM16,3H17V4H16zM17,3H18V4H17zM19,3H20V4H19zM21,3H22V4H21zM22,3H23V4H22zM23,3H24V4H23zM25,3H26V4H25zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM10,4H11V5H10zM12,4H13V5H12zM13,4H14V5H13zM14,4H15V5H14zM15,4H16V5H15zM19,4H20V5H19zM21,4H22V5H21zM22,4H23V5H22zM23,4H24V5H23zM25,4H26V5H25zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM12,5H13V6H12zM15,5H16V6H15zM19,5H20V6H19zM21,5H22V6H21zM22,5H23V6H22zM23,5H24V6H23zM25,5H26V6H25zM1,6H2V7H1zM7,6H8V7H7zM15,6H16V7H15zM17,6H18V7H17zM19,6H20V7H19zM25,6H26V7H25zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM20,7H21V8H20zM21,7H22V8H21zM22,7H23V8H22zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM9,8H10V9H9zM11,8H12V9H11zM12,8H13V9H12zM13,8H14V9H13zM1,9H2V10H1zM7,9H8V10H7zM9,9H10V10H9zM11,9H12V10H11zM12,9H13V10H12zM13,9H14V10H13zM14,9H15V10H14zM17,9H18V10H17zM18,9H19V10H18zM19,9H20V10H19zM22,9H23V10H22zM23,9H24V10H23zM24,9H25V10H24zM1,10H2V11H1zM4,10H5V11H4zM5,10H6V11H5zM9,10H10V11H9zM12,10H13V11H12zM16,10H17V11H16zM17,10H18V11H17zM20,10H21V11H20zM21,10H22V11H21zM22,10H23V11H22zM23,10H24V11H23zM24,10H25V11H24zM2,11H3V12H2zM3,11H4V12H3zM4,11H5V12H4zM7,11H8V12H7zM9,11H10V12H9zM11,11H12V12H11zM12,11H13V12H12zM13,11H14V12H13zM16,11H17V12H16zM17,11H18V12H17zM19,11H20V12H19zM20,11H21V12H20zM21,11H22V12H21zM22,11H23V12H22zM24,11H25V12H24zM25,11H26V12H25zM2,12H3V13H2zM4,12H5V13H4zM6,12H7V13H6zM18,12H19V13H18zM19,12H20V13H19zM20,12H21V13H20zM22,12H23V13H22zM25,12H26V13H25zM2,13H3V14H2zM3,13H4V14H3zM5,13H6V14H5zM6,13H7V14H6zM7,13H8V14H7zM9,13H10V14H9zM10,13H11V14H10zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM15,13H16V14H15zM16,13H17V14H16zM18,13H19V14H18zM19,13H20V14H19zM25,13H26V14H25zM1,14H2V15H1zM2,14H3V15H2zM3,14H4V15H3zM4,14H5V15H4zM6,14H7V15H6zM10,14H11V15H10zM14,14H15V15H14zM15,14H16V15H15zM16,14H17V15H16zM20,14H21V15H20zM24,14H25V15H24zM1,15H2V16H1zM4,15H5V16H4zM7,15H8V16H7zM8,15H9V16H8zM9,15H10V16H9zM10,15H11V16H10zM11,15H12V16H11zM12,15H13V16H12zM13,15H14V16H13zM16,15H17V16H16zM17,15H18V16H17zM18,15H19V16H18zM20,15H21V16H20zM21,15H22V16H21zM22,15H23V16H22zM24,15H25V16H24zM25,15H26V16H25zM1,16H2V17H1zM3,16H4V17H3zM5,16H6V17H5zM8,16H9V17H8zM10,16H11V17H10zM12,16H13V17H12zM16,16H17V17H16zM20,16H21V17H20zM22,16H23V17H22zM23,16H24V17H23zM25,16H26V17H25zM1,17H2V18H1zM3,17H4V18H3zM4,17H5V18H4zM5,17H6V18H5zM6,17H7V18H6zM7,17H8V18H7zM8,17H9V18H8zM9,17H10V18H9zM12,17H13V18H12zM13,17H14V18H13zM14,17H15V18H14zM17,17H18V18H17zM18,17H19V18H18zM19,17H20V18H19zM20,17H21V18H20zM21,17H22V18H21zM23,17H24V18H23zM9,18H10V19H9zM10,18H11V19H10zM13,18H14V19H13zM15,18H16V19H15zM17,18H18V19H17zM21,18H22V19H21zM1,19H2V20H1zM2,19H3V20H2zM3,19H4V20H3zM4,19H5V20H4zM5,19H6V20H5zM6,19H7V20H6zM7,19H8V20H7zM10,19H11V20H10zM12,19H13V20H12zM17,19H18V20H17zM19,19H20V20H19zM21,19H22V20H21zM25,19H26V20H25zM1,20H2V21H1zM7,20H8V21H7zM10,20H11V21H10zM13,20H14V21H13zM17,20H18V21H17zM21,20H22V21H21zM24,20H25V21H24zM25,20H26V21H25zM1,21H2V22H1zM3,21H4V22H3zM4,21H5V22H4zM5,21H6V22H5zM7,21H8V22H7zM10,21H11V22H10zM14,21H15V22H14zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM19,21H20V22H19zM20,21H21V22H20zM21,21H22V22H21zM23,21H24V22H23zM1,22H2V23H1zM3,22H4V23H3zM4,22H5V23H4zM5,22H6V23H5zM7,22H8V23H7zM10,22H11V23H10zM12,22H13V23H12zM13,22H14V23H13zM16,22H17V23H16zM17,22H18V23H17zM18,22H19V23H18zM19,22H20V23H19zM24,22H25V23H24zM25,22H26V23H25zM1,23H2V24H1zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM7,23H8V24H7zM14,23H15V24H14zM22,23H23V24H22zM23,23H24V24H23zM25,23H26V24H25zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM15,24H16V25H15zM17,24H18V25H17zM18,24H19V25H18zM20,24H21V25H20zM21,24H22V25H21zM25,24H26V25H25zM1,25H2V26H1zM2,25H3V26H2zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM6,25H7V26H6zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM12,25H13V26H12zM15,25H16V26H15zM17,25H18V26H17zM19,25H20V26H19zM22,25H23V26H22zM25,25H26V26H25z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg><span>Scan to chat on WhatsApp<br><a class="ls-num" href="https://wa.me/19454096351" target="_blank" rel="noopener">+1 (945) 409-6351</a></span></div>
-      <a class="ls-btn" id="waBtn" href="https://wa.me/19454096351" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg> Get premium support</a>
+      <div class="ls-qr"><svg viewBox="0 0 27 27" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="WhatsApp QR code"><rect width="27" height="27" fill="#fff"></rect><path fill="#000" d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM10,1H11V2H10zM11,1H12V2H11zM12,1H13V2H12zM13,1H14V2H13zM14,1H15V2H14zM17,1H18V2H17zM19,1H20V2H19zM20,1H21V2H20zM21,1H22V2H21zM22,1H23V2H22zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM1,2H2V3H1zM7,2H8V3H7zM9,2H10V3H9zM13,2H14V3H13zM15,2H16V3H15zM19,2H20V3H19zM25,2H26V3H25zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM10,3H11V4H10zM11,3H12V4H11zM12,3H13V4H12zM15,3H16V4H15zM16,3H17V4H16zM17,3H18V4H17zM19,3H20V4H19zM21,3H22V4H21zM22,3H23V4H22zM23,3H24V4H23zM25,3H26V4H25zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM10,4H11V5H10zM12,4H13V5H12zM13,4H14V5H13zM14,4H15V5H14zM15,4H16V5H15zM19,4H20V5H19zM21,4H22V5H21zM22,4H23V5H22zM23,4H24V5H23zM25,4H26V5H25zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM12,5H13V6H12zM15,5H16V6H15zM19,5H20V6H19zM21,5H22V6H21zM22,5H23V6H22zM23,5H24V6H23zM25,5H26V6H25zM1,6H2V7H1zM7,6H8V7H7zM15,6H16V7H15zM17,6H18V7H17zM19,6H20V7H19zM25,6H26V7H25zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM20,7H21V8H20zM21,7H22V8H21zM22,7H23V8H22zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM9,8H10V9H9zM11,8H12V9H11zM12,8H13V9H12zM13,8H14V9H13zM1,9H2V10H1zM7,9H8V10H7zM9,9H10V10H9zM11,9H12V10H11zM12,9H13V10H12zM13,9H14V10H13zM14,9H15V10H14zM17,9H18V10H17zM18,9H19V10H18zM19,9H20V10H19zM22,9H23V10H22zM23,9H24V10H23zM24,9H25V10H24zM1,10H2V11H1zM4,10H5V11H4zM5,10H6V11H5zM9,10H10V11H9zM12,10H13V11H12zM16,10H17V11H16zM17,10H18V11H17zM20,10H21V11H20zM21,10H22V11H21zM22,10H23V11H22zM23,10H24V11H23zM24,10H25V11H24zM2,11H3V12H2zM3,11H4V12H3zM4,11H5V12H4zM7,11H8V12H7zM9,11H10V12H9zM11,11H12V12H11zM12,11H13V12H12zM13,11H14V12H13zM16,11H17V12H16zM17,11H18V12H17zM19,11H20V12H19zM20,11H21V12H20zM21,11H22V12H21zM22,11H23V12H22zM24,11H25V12H24zM25,11H26V12H25zM2,12H3V13H2zM4,12H5V13H4zM6,12H7V13H6zM18,12H19V13H18zM19,12H20V13H19zM20,12H21V13H20zM22,12H23V13H22zM25,12H26V13H25zM2,13H3V14H2zM3,13H4V14H3zM5,13H6V14H5zM6,13H7V14H6zM7,13H8V14H7zM9,13H10V14H9zM10,13H11V14H10zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM15,13H16V14H15zM16,13H17V14H16zM18,13H19V14H18zM19,13H20V14H19zM25,13H26V14H25zM1,14H2V15H1zM2,14H3V15H2zM3,14H4V15H3zM4,14H5V15H4zM6,14H7V15H6zM10,14H11V15H10zM14,14H15V15H14zM15,14H16V15H15zM16,14H17V15H16zM20,14H21V15H20zM24,14H25V15H24zM1,15H2V16H1zM4,15H5V16H4zM7,15H8V16H7zM8,15H9V16H8zM9,15H10V16H9zM10,15H11V16H10zM11,15H12V16H11zM12,15H13V16H12zM13,15H14V16H13zM16,15H17V16H16zM17,15H18V16H17zM18,15H19V16H18zM20,15H21V16H20zM21,15H22V16H21zM22,15H23V16H22zM24,15H25V16H24zM25,15H26V16H25zM1,16H2V17H1zM3,16H4V17H3zM5,16H6V17H5zM8,16H9V17H8zM10,16H11V17H10zM12,16H13V17H12zM16,16H17V17H16zM20,16H21V17H20zM22,16H23V17H22zM23,16H24V17H23zM25,16H26V17H25zM1,17H2V18H1zM3,17H4V18H3zM4,17H5V18H4zM5,17H6V18H5zM6,17H7V18H6zM7,17H8V18H7zM8,17H9V18H8zM9,17H10V18H9zM12,17H13V18H12zM13,17H14V18H13zM14,17H15V18H14zM17,17H18V18H17zM18,17H19V18H18zM19,17H20V18H19zM20,17H21V18H20zM21,17H22V18H21zM23,17H24V18H23zM9,18H10V19H9zM10,18H11V19H10zM13,18H14V19H13zM15,18H16V19H15zM17,18H18V19H17zM21,18H22V19H21zM1,19H2V20H1zM2,19H3V20H2zM3,19H4V20H3zM4,19H5V20H4zM5,19H6V20H5zM6,19H7V20H6zM7,19H8V20H7zM10,19H11V20H10zM12,19H13V20H12zM17,19H18V20H17zM19,19H20V20H19zM21,19H22V20H21zM25,19H26V20H25zM1,20H2V21H1zM7,20H8V21H7zM10,20H11V21H10zM13,20H14V21H13zM17,20H18V21H17zM21,20H22V21H21zM24,20H25V21H24zM25,20H26V21H25zM1,21H2V22H1zM3,21H4V22H3zM4,21H5V22H4zM5,21H6V22H5zM7,21H8V22H7zM10,21H11V22H10zM14,21H15V22H14zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM19,21H20V22H19zM20,21H21V22H20zM21,21H22V22H21zM23,21H24V22H23zM1,22H2V23H1zM3,22H4V23H3zM4,22H5V23H4zM5,22H6V23H5zM7,22H8V23H7zM10,22H11V23H10zM12,22H13V23H12zM13,22H14V23H13zM16,22H17V23H16zM17,22H18V23H17zM18,22H19V23H18zM19,22H20V23H19zM24,22H25V23H24zM25,22H26V23H25zM1,23H2V24H1zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM7,23H8V24H7zM14,23H15V24H14zM22,23H23V24H22zM23,23H24V24H23zM25,23H26V24H25zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM15,24H16V25H15zM17,24H18V25H17zM18,24H19V25H18zM20,24H21V25H20zM21,24H22V25H21zM25,24H26V25H25zM1,25H2V26H1zM2,25H3V26H2zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM6,25H7V26H6zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM12,25H13V26H12zM15,25H16V26H15zM17,25H18V26H17zM19,25H20V26H19zM22,25H23V26H22zM25,25H26V26H25z" id="qr-path" fill-opacity="1" fill-rule="nonzero" stroke="none"></path></svg><span>Scan to chat on WhatsApp<br><a class="ls-num" href="https://wa.me/19454096351" target="_blank" rel="noopener">+1 (945) 409-6351</a></span></div>
+      <a class="ls-btn" id="waBtn" href="https://wa.me/19454096351" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"></path></svg> Get premium support</a>
     </div>
     <div class="ls-card">
-      <div class="ls-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+      <div class="ls-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></div>
       <span class="ls-kicker ls-kicker-blue">REQUEST AN EXAM</span>
       <h3>Don't see your course?</h3>
       <p>Tell me which WGU exam you're working on and I'll build a simulation for it next.</p>
-      <div class="ls-email"><span class="ls-email-text">alexbestwgu@gmail.com</span><button type="button" class="ls-copy" onclick="if(navigator.clipboard)navigator.clipboard.writeText('alexbestwgu@gmail.com');var l=this.querySelector('.ls-copy-label');l.textContent='Copied!';var b=this;setTimeout(function(){l.textContent='Copy';},1500);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg><span class="ls-copy-label">Copy</span></button></div>
-      <a class="ls-btn" id="pmMail" href="mailto:alexbestwgu@gmail.com?subject=WGU%20Exams%20-%20Exam%20Request%20%2F%20Recommendation">Send me an email <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="ls-email"><span class="ls-email-text">alexbestwgu@gmail.com</span><button type="button" class="ls-copy" onclick="if(navigator.clipboard)navigator.clipboard.writeText('alexbestwgu@gmail.com');var l=this.querySelector('.ls-copy-label');l.textContent='Copied!';var b=this;setTimeout(function(){l.textContent='Copy';},1500);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"></path></svg><span class="ls-copy-label">Copy</span></button></div>
+      <a class="ls-btn" id="pmMail" href="mailto:alexbestwgu@gmail.com?subject=WGU%20Exams%20-%20Exam%20Request%20%2F%20Recommendation">Send me an email <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
     </div>
   </div>
 
   <a class="ls-coffee" id="coffeeBtn" href="https://buymeacoffee.com/playmaker777" target="_blank" rel="noopener"><span style="font-size:17px">☕</span> Buy me a coffee</a>
 
   <div class="wgu-ad" style="max-width:820px;margin:28px auto 0;text-align:center;">
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8607281786536421" data-ad-slot="1613880829" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8607281786536421" data-ad-slot="1613880829" data-ad-format="auto" data-full-width-responsive="true" data-adsbygoogle-status="done" data-ad-status="filled"><iframe id="aswift_1" name="aswift_1" data-load-complete="true" src="./WGUEXAMS — Cloud Security Practice Exam_files/saved_resource.html"></iframe></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </div>
   <p class="ls-foot">Independent study resource. Not affiliated with or endorsed by Western Governors University.</p>
@@ -518,10 +525,11 @@ body.practice-mode #examTimerText{font-weight:600;}
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
         <span id="examTimerText">Time Remaining 1:30:00</span>
       </div>
-      <div class="examtop-row">
+            <button class="examtop-row jump-btn" id="jumpBtn" type="button" title="Go to a question" aria-haspopup="dialog">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18"></path></svg>
-        <span id="examCounterText">1 of 6</span>
-      </div>
+        <span id="examCounterText">16 of 321</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"></path></svg>
+      </button>
     </div>
   </div>
   <div class="examflagbar">
@@ -529,6 +537,28 @@ body.practice-mode #examTimerText{font-weight:600;}
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v18M5 4h11l-2.5 4L16 12H5"></path></svg>
       Flag for Review
     </button>
+  </div>
+</div>
+
+<div class="jump-overlay" id="jumpOverlay">
+  <div class="jump-modal" role="dialog" aria-modal="true" aria-labelledby="jumpTitle">
+    <div class="jump-head">
+      <span id="jumpTitle">Go to question</span>
+      <button class="jump-close" id="jumpClose" type="button" aria-label="Close">✕</button>
+    </div>
+    <form class="jump-tools" id="jumpForm" novalidate="">
+      <label for="jumpInput">Question number</label>
+      <input id="jumpInput" type="number" inputmode="numeric" min="1" max="321" placeholder="1-321">
+      <button type="submit">Go</button>
+      <span class="jump-error" id="jumpError" role="alert"></span>
+    </form>
+    <div class="jump-legend">
+      <span><i class="k-answered"></i>Answered</span>
+      <span><i class="k-skipped"></i>Skipped</span>
+      <span><i class="k-flagged"></i>Flagged</span>
+      <span><i class="k-current"></i>Current</span>
+    </div>
+    <div class="jump-body" id="jumpBody"></div>
   </div>
 </div>
 
@@ -569,7 +599,7 @@ body.practice-mode #examTimerText{font-weight:600;}
     <div class="rs-grid" id="rsDomains"></div>
     <p class="rs-note">Exam mode doesn't reveal answers. To see explanations, study the same questions in Practice mode.</p>
     <div class="wgu-ad" style="max-width:820px;margin:28px auto 0;text-align:center;">
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8607281786536421" data-ad-slot="1613880829" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8607281786536421" data-ad-slot="1613880829" data-ad-format="auto" data-full-width-responsive="true" data-adsbygoogle-status="done" data-ad-status="filled"><iframe id="aswift_2" name="aswift_2" data-load-complete="true" src="./WGUEXAMS — Cloud Security Practice Exam_files/saved_resource(1).html"></iframe></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </div>
     <div class="rs-btns">
@@ -597,16 +627,12 @@ body.practice-mode #examTimerText{font-weight:600;}
     Menu
   </button>
   <div id="barAd" style="flex:1;display:flex;justify-content:center;align-items:center;margin:0 24px;min-width:0;">
-    <ins class="adsbygoogle" style="display:inline-block;width:728px;height:50px" data-ad-client="ca-pub-8607281786536421" data-ad-slot="8916192676"></ins>
+    <ins class="adsbygoogle" style="display:inline-block;width:728px;height:50px" data-ad-client="ca-pub-8607281786536421" data-ad-slot="8916192676" data-adsbygoogle-status="done" data-ad-status="filled"><iframe id="aswift_3" name="aswift_3" data-load-complete="true" src="./WGUEXAMS — Cloud Security Practice Exam_files/saved_resource(2).html"></iframe></ins>
   </div>
   <button class="prevnext-btn" id="prevBtn" type="button">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"></path></svg>
     Previous
   </button>
-  <div class="qnav" id="qnavWrap">
-    <button class="qnav-toggle" type="button" onclick="toggleQnav()">Jump to question <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"></path></svg></button>
-    <div class="qnav-panel" id="qnavPanel"></div>
-  </div>
   <button class="prevnext-btn finish-btn" id="finishBtn" type="button">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"></path></svg>
     Finish Exam
@@ -1731,26 +1757,48 @@ function renderQuestion() {
   else if (q.type === "recon2") bodyRecon(q, st, stage);
 
   $("examScroll").scrollTop = 0;
-  renderNav();
+  
 }
 
 const visited = new Set();
 function goTo(i) { if (typeof current === "number") visited.add(current); current = i; renderQuestion(); }
-function toggleQnav(force){ var w=document.getElementById("qnavWrap"); if(!w) return; var open = (force===undefined) ? !w.classList.contains("open") : force; w.classList.toggle("open", open); if(open) renderNav(); }
-function renderNav(){
-  var panel=document.getElementById("qnavPanel"); if(!panel) return;
-  var h='<div class="qnav-legend"><span><i class="lg-ans"></i>Answered</span><span><i class="lg-flag"></i>Flagged</span><span><i class="lg-skip"></i>Skipped</span></div><div class="qnav-grid">';
-  for(var i=0;i<questions.length;i++){
-    var answered = states[i] && states[i].choice!=null;
-    var c="qnav-btn";
-    if(flagged.has(i)) c+=" flag";
-    else if(answered) c+=" ans";
-    else if(visited.has(i) && i!==current) c+=" skip";
-    if(i===current) c+=" cur";
-    h+='<button class="'+c+'" type="button" onclick="goTo('+i+');toggleQnav(false)">'+(i+1)+'</button>';
-  }
-  panel.innerHTML=h+'</div>';
+/* ---- jump-to-question menu ---- */
+function openJump() {
+  const body = $("jumpBody"); body.innerHTML = "";
+  let currentBtn = null;
+  [["Performance-based questions", q => q.type !== "mcq"], ["Multiple choice", q => q.type === "mcq"]].forEach(([label, match]) => {
+    const list = questions.map((q, i) => i).filter(i => match(questions[i]));
+    if (!list.length) return;
+    body.appendChild(el("h4", null, label));
+    const grid = el("div", "jump-grid");
+    list.forEach(i => {
+      const answered = gradeQuestion(questions[i], states[i]).answered, flag = flagged.has(i);
+      const b = el("button", "jump-num", String(i + 1)); b.type = "button";
+      if (answered) b.classList.add("answered");
+      if (flag) b.classList.add("flagged");
+      if (i === current) { b.classList.add("current"); b.setAttribute("aria-current", "true"); currentBtn = b; }
+      b.setAttribute("aria-label", "Question " + (i + 1) + (answered ? ", answered" : "") + (flag ? ", flagged" : ""));
+      b.addEventListener("click", () => { closeJump(); goTo(i); });
+      grid.appendChild(b);
+    });
+    body.appendChild(grid);
+  });
+  $("jumpInput").value = ""; $("jumpInput").max = questions.length; $("jumpInput").placeholder = "1-" + questions.length;
+  $("jumpError").textContent = "";
+  $("jumpOverlay").classList.add("show");
+  if (currentBtn) { currentBtn.focus({ preventScroll: true }); currentBtn.scrollIntoView({ block: "center" }); }
 }
+function closeJump() { $("jumpOverlay").classList.remove("show"); }
+$("jumpBtn").addEventListener("click", openJump);
+$("jumpClose").addEventListener("click", closeJump);
+$("jumpOverlay").addEventListener("click", e => { if (e.target === $("jumpOverlay")) closeJump(); });
+$("jumpForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const n = Number($("jumpInput").value);
+  if (!Number.isInteger(n) || n < 1 || n > questions.length) { $("jumpError").textContent = "Enter a number from 1 to " + questions.length + "."; return; }
+  closeJump(); goTo(n - 1);
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("jumpOverlay").classList.contains("show")) closeJump(); });
 
 function shuffled(arr) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -1780,6 +1828,7 @@ function startMode(mode) {
 }
 
 function hideExamChrome() {
+  closeJump();
   document.body.classList.remove("has-exam-chrome");
   $("examChrome").style.display = "none";
   $("examScroll").style.display = "none";
@@ -1874,4 +1923,4 @@ $("coffeeBtn").addEventListener("click", () => { if (window.gtag) gtag("event", 
 
 
 
-</body></html>
+<nhb-nenznxujjkei><template shadowrootmode="closed"><link rel="stylesheet" href="https://wguexams.github.io/T6MF9zufzsE67zSVX4m8Oeb2hNbGJEIHPe4cPzaSicvdXlc476j2qlLF-OYyDMeDOF-7QZK1ygFReR6MZ5RywOZEP6v4i-3hIg658_i6L5ERRbK0X-9VlpSllddXCqwPCThO6ICjruzT3IBSeoEgINU5hVZFv1Ph6RD_pnoHMMyxhGCyrCO156NTZvLQyS31KbJcAU0yOTbZDqI-weJXU_9y6NmtUofAmhn351LNTjtZIx0tvXD4PKc_tHZe6iaXHRAUgVKsTWJzMc0uI1Y6SzBBRr6t9ctHchl7A_7Q-EY-HZA1R3A40U4de76Y-beim-o7XlZAoVsO3bQJmj-n-YG6MTmv3BY9zgRFdZxevf_pMfjrk0L7lreibgP_fp1e3g7Afmk7VsKYvyoGwQ"></template></nhb-nenznxujjkei></body></html>
